@@ -1,0 +1,1 @@
+{"Version":1,"Hash":"Qki4bmuFKqnYwhWa9t2gRBrx6GIcJH7GsleLoV8O8n4=","Source":"Hrms.Api","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[{"Name":"Hrms.Api\\wwwroot","Source":"Hrms.Api","ContentRoot":"C:\\Jenish\\HRMS\\backend\\src\\Hrms.Api\\wwwroot\\","BasePath":"/","Pattern":"**"}],"Assets":[],"Endpoints":[]}

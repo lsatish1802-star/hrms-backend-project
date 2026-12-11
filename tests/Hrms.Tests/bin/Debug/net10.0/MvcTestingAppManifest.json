@@ -1,0 +1,6 @@
+{
+  "Hrms.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Jenish\\HRMS\\backend\\src\\Hrms.Api",
+  "Hrms.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Jenish\\HRMS\\backend\\src\\Hrms.Application",
+  "Hrms.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Jenish\\HRMS\\backend\\src\\Hrms.Domain",
+  "Hrms.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Jenish\\HRMS\\backend\\src\\Hrms.Infrastructure"
+}

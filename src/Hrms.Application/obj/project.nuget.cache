@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "wSqWk+Lvrzw=",
+  "success": true,
+  "projectFilePath": "C:\\Jenish\\HRMS\\backend\\src\\Hrms.Application\\Hrms.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jenis\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.13\\microsoft.extensions.configuration.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\jenis\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.13\\microsoft.extensions.dependencyinjection.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\jenis\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.13\\microsoft.extensions.logging.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\jenis\\.nuget\\packages\\microsoft.extensions.options\\10.0.13\\microsoft.extensions.options.10.0.13.nupkg.sha512",
+    "C:\\Users\\jenis\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.13\\microsoft.extensions.primitives.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

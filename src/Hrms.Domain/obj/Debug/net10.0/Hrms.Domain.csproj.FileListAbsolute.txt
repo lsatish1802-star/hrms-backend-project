@@ -1,0 +1,12 @@
+C:\Jenish\HRMS\backend\src\Hrms.Domain\bin\Debug\net10.0\Hrms.Domain.deps.json
+C:\Jenish\HRMS\backend\src\Hrms.Domain\bin\Debug\net10.0\Hrms.Domain.dll
+C:\Jenish\HRMS\backend\src\Hrms.Domain\bin\Debug\net10.0\Hrms.Domain.pdb
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.AssemblyInfoInputs.cache
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.AssemblyInfo.cs
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.csproj.CoreCompileInputs.cache
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.sourcelink.json
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.dll
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\refint\Hrms.Domain.dll
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\Hrms.Domain.pdb
+C:\Jenish\HRMS\backend\src\Hrms.Domain\obj\Debug\net10.0\ref\Hrms.Domain.dll
